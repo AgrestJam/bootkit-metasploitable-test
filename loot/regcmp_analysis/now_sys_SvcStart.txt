@@ -1,0 +1,1082 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\1394ohci
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ACPI
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AcpiPmi
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\adp94xx
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\adpahci
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\adpu320
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AeLookupSvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AFD
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\agp440
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ALG
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\aliide
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdide
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AmdK8
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AmdPPM
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdsata
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdsbs
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdxata
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppHostSvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppID
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppIDSvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Appinfo
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppMgmt
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\arc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\arcsas
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\aspnet_state
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AsyncMac
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\atapi
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AudioEndpointBuilder
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AudioSrv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\b06bdrv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\b57nd60a
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Beep
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BFE
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BITS
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\blbdrive
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\bowser
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrFiltLo
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrFiltUp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Browser
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Brserid
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrSerWdm
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrUsbMdm
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrUsbSer
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\cdfs
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\cdrom
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CertPropSvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CLFS
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v2.0.50727_32
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v2.0.50727_64
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v4.0.30319_32
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v4.0.30319_64
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CmBatt
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\cmdide
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CNG
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Compbatt
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CompositeBus
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\COMSysApp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\crcdisk
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CryptSvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DcomLaunch
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\defragsvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DesktopCentralServer
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DfsC
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Dhcp
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\discache
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Disk
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\dmvsc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Dnscache
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\domain1
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\dot3svc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DPS
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DXGKrnl
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\E1G60
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\EapHost
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ebdrv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\EFS
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\elasticsearch-service-x64
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\elxstor
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ErrDev
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\eventlog
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\EventSystem
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\exfat
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\fastfat
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FCRegSvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\fdc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\fdPHost
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FDResPub
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FileInfo
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Filetrace
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\flpydisk
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FltMgr
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FontCache
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FsDepends
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Fs_Rec
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ftpsvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\gagp30kx
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\gpsvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HDAudBus
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HidBatt
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\hidserv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HidUsb
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\hkmsvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HpSAMD
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HTTP
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\hwpolicy
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\i8042prt
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iaStorV
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iirsp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IKEEXT
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\intelide
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\intelppm
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ioatdma
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IPBusEnum
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IpFilterDriver
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iphlpsvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IPMIDRV
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IPNAT
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\isapnp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iScsiPrt
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\jenkins
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\jmx
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\kbdclass
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\kbdhid
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KeyIso
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KSecDD
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KSecPkg
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ksthunk
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KtmRm
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LanmanServer
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LanmanWorkstation
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\lltdio
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\lltdsvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\lmhosts
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_FC
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_SAS
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_SAS2
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_SCSI
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\luafv
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MEDC Server Component - Notification Server
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MEDCServerComponent-Apache
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\megasas
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MegaSR
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MMCSS
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Modem
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\monitor
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mouclass
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mouhid
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mountmgr
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mpio
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mpsdrv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MpsSvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mrxsmb
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mrxsmb10
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mrxsmb20
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msahci
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msdsm
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MSDTC
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Msfs
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mshidkmdf
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msisadrv
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MSiSCSI
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msiserver
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MsRPC
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mssmbios
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MTConfig
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Mup
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\napagent
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NDIS
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NdisCap
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NdisTapi
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Ndisuio
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NdisWan
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NDProxy
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetBIOS
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetBT
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Netlogon
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Netman
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetMsmqActivator
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetPipeActivator
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\netprofm
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetTcpActivator
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetTcpPortSharing
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nfrd960
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NlaSvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Npfs
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nsi
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nsiproxy
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Ntfs
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Null
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nvraid
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nvstor
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nv_agp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ohci1394
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\OpenSSHd
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Parport
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\partmgr
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pci
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pciide
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pcmcia
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pcw
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PEAUTH
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PerfHost
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pla
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PlugPlay
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PolicyAgent
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Power
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PptpMiniport
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Processor
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ProfSvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ProtectedStorage
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Psched
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ql2300
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ql40xx
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasAcd
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasAgileVpn
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasAuto
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Rasl2tp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasMan
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasPppoe
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasSstp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\rdbss
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\rdpbus
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPCDD
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPDR
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPENCDD
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPREFMP
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPWD
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RemoteAccess
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RemoteRegistry
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RpcEptMapper
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RpcLocator
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RpcSs
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RSoPProv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\rspndr
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\s3cap
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sacdrv
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sacsvr
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SamSs
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sbp2port
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SCardSvr
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\scfilter
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Schedule
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SCPolicySvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\secdrv
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\seclogon
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SENS
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Serenum
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Serial
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sermouse
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SessionEnv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sffdisk
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sffp_mmc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sffp_sd
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sfloppy
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SharedAccess
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ShellHWDetection
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SiSRaid2
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SiSRaid4
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Smb
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SNMP
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SNMPTRAP
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\spldr
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Spooler
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sppsvc
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sppuinotify
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\srv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\srv2
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\srvnet
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SSDPSRV
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SstpSvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\stexstor
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\storflt
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\storvsc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\storvsp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\swenum
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\swprv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TapiSrv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TBS
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Tcpip
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TCPIP6
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tcpipreg
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TDPIPE
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TDTCP
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tdx
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TermDD
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TermService
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\THREADORDER
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Tomcat8
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TrkWks
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TrustedInstaller
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tssecsrv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TsUsbFlt
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TsUsbGD
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tunnel
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\uagp35
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\udfs
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UI0Detect
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\uliagpkx
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\umbus
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UmPass
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UmRdpService
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\upnphost
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbccgp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbehci
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbhub
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbohci
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbprint
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\USBSTOR
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbuhci
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UxSms
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VaultSvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxGuest
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxMouse
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxService
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxSF
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxVideo
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vdrvroot
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vds
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vga
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VgaSave
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vhdmp
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\viaide
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Vid
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vmbus
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VMBusHID
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\volmgr
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\volmgrx
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\volsnap
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vsmraid
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VSS
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\W32Time
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\W3SVC
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WacomPen
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wampapache
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wampmysqld
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WANARP
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wanarpv6
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WAS
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WcsPlugInService
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wd
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wdf01000
+    Start    REG_DWORD    0x0
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WdiServiceHost
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WdiSystemHost
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wecsvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wercplsupport
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WerSvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WfpLwf
+    Start    REG_DWORD    0x1
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WIMMount
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WinHttpAutoProxySvc
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Winmgmt
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WinRM
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Winsock
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WLMS
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WmiAcpi
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wmiApSrv
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WPDBusEnum
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ws2ifsl
+    Start    REG_DWORD    0x4
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wuauserv
+    Start    REG_DWORD    0x2
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WudfPf
+    Start    REG_DWORD    0x3
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wudfsvc
+    Start    REG_DWORD    0x3
+
+End of search: 360 match(es) found.

@@ -1,0 +1,4 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SW\Wow6432Node\Microsoft\Windows\CurrentVersion\Run
+    SunJavaUpdateSched    REG_SZ    C:\Program Files (x86)\Common Files\Java\Java Update\jusched.exe
+

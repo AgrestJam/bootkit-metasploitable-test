@@ -1,0 +1,5 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\hivedump
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Microsoft
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\rails
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\update_wp_db

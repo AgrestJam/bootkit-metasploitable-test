@@ -1,0 +1,26 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\7-Zip
+    DisplayName    REG_SZ    7-Zip 22.01 (x64)
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\OpenSSH
+    DisplayName    REG_SZ    OpenSSH for Windows 7.1p1-1 (remove only)
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\Oracle VM VirtualBox Guest Additions
+    DisplayName    REG_SZ    Oracle VM VirtualBox Guest Additions 6.0.8
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\{26784146-6E05-3FF9-9335-786C7C0FB5BE}
+    DisplayName    REG_SZ    Microsoft .NET Framework 4.5.2
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\{26A24AE4-039D-4CA4-87B4-2F64180251F0}
+    DisplayName    REG_SZ    Java 8 Update 251 (64-bit)
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\{5FCE6D76-F5DC-37AB-B2B8-22AB8CEDB1D4}
+    DisplayName    REG_SZ    Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\{64A3A4F4-B792-11D6-A78A-00B0D0180211}
+    DisplayName    REG_SZ    Java SE Development Kit 8 Update 211 (64-bit)
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Uninstall\{92FB6C44-E685-45AD-9B20-CADF4CABA132} - 1033
+    DisplayName    REG_SZ    Microsoft .NET Framework 4.5.2
+
+End of search: 8 match(es) found.

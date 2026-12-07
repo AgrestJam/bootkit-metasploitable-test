@@ -1,0 +1,1040 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\1394ohci
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\1394ohci.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ACPI
+    ImagePath    REG_EXPAND_SZ    system32\drivers\ACPI.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AcpiPmi
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\acpipmi.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\adp94xx
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\adp94xx.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\adpahci
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\adpahci.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\adpu320
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\adpu320.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AeLookupSvc
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AFD
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\afd.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\agp440
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\agp440.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ALG
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\alg.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\aliide
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\aliide.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdide
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\amdide.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AmdK8
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\amdk8.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AmdPPM
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\amdppm.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdsata
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\amdsata.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdsbs
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\amdsbs.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\amdxata
+    ImagePath    REG_EXPAND_SZ    system32\drivers\amdxata.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppHostSvc
+    ImagePath    REG_EXPAND_SZ    %windir%\system32\svchost.exe -k apphost
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppID
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\appid.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppIDSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Appinfo
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AppMgmt
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\arc
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\arc.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\arcsas
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\arcsas.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\aspnet_state
+    ImagePath    REG_EXPAND_SZ    %systemroot%\Microsoft.NET\Framework64\v2.0.50727\aspnet_state.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AsyncMac
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\asyncmac.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\atapi
+    ImagePath    REG_EXPAND_SZ    system32\drivers\atapi.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AudioEndpointBuilder
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\AudioSrv
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\b06bdrv
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\bxvbda.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\b57nd60a
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\b57nd60a.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BFE
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k LocalServiceNoNetwork
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BITS
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\blbdrive
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\blbdrive.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\bowser
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\bowser.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrFiltLo
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\BrFiltLo.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrFiltUp
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\BrFiltUp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Browser
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Brserid
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\Drivers\Brserid.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrSerWdm
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\Drivers\BrSerWdm.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrUsbMdm
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\Drivers\BrUsbMdm.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\BrUsbSer
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\Drivers\BrUsbSer.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\cdfs
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\cdfs.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\cdrom
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\cdrom.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CertPropSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CLFS
+    ImagePath    REG_EXPAND_SZ    System32\CLFS.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v2.0.50727_32
+    ImagePath    REG_EXPAND_SZ    %systemroot%\Microsoft.NET\Framework\v2.0.50727\mscorsvw.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v2.0.50727_64
+    ImagePath    REG_EXPAND_SZ    %systemroot%\Microsoft.NET\Framework64\v2.0.50727\mscorsvw.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v4.0.30319_32
+    ImagePath    REG_EXPAND_SZ    C:\Windows\Microsoft.NET\Framework\v4.0.30319\mscorsvw.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\clr_optimization_v4.0.30319_64
+    ImagePath    REG_EXPAND_SZ    C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorsvw.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CmBatt
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\CmBatt.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\cmdide
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\cmdide.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CNG
+    ImagePath    REG_EXPAND_SZ    System32\Drivers\cng.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Compbatt
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\compbatt.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CompositeBus
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\CompositeBus.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\COMSysApp
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\dllhost.exe /Processid:{02D4B3F1-FD88-11D1-960D-00805FC79235}
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\crcdisk
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\crcdisk.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\CryptSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k NetworkService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DcomLaunch
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k DcomLaunch
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\defragsvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k defragsvc
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DesktopCentralServer
+    ImagePath    REG_EXPAND_SZ    C:\ManageEngine\DesktopCentral_Server\bin\wrapper.exe -s C:\ManageEngine\DesktopCentral_Server\conf\wrapper.conf
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DfsC
+    ImagePath    REG_EXPAND_SZ    System32\Drivers\dfsc.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Dhcp
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\discache
+    ImagePath    REG_EXPAND_SZ    System32\drivers\discache.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Disk
+    ImagePath    REG_EXPAND_SZ    system32\drivers\disk.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\dmvsc
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\dmvsc.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Dnscache
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k NetworkService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\domain1
+    ImagePath    REG_EXPAND_SZ    C:\glassfish\glassfish4\glassfish\domains\domain1\bin\domain1Service.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\dot3svc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DPS
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalServiceNoNetwork
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\DXGKrnl
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\drivers\dxgkrnl.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\E1G60
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\E1G6032E.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\EapHost
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ebdrv
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\evbda.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\EFS
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\lsass.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\elasticsearch-service-x64
+    ImagePath    REG_EXPAND_SZ    "C:\Program Files\elasticsearch-1.1.1\bin\elasticsearch-service-x64.exe" //RS//elasticsearch-service-x64
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\elxstor
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\elxstor.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ErrDev
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\errdev.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\eventlog
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalServiceNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\EventSystem
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FCRegSvc
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k LocalServiceNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\fdc
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\fdc.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\fdPHost
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FDResPub
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FileInfo
+    ImagePath    REG_EXPAND_SZ    system32\drivers\fileinfo.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Filetrace
+    ImagePath    REG_EXPAND_SZ    system32\drivers\filetrace.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\flpydisk
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\flpydisk.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FltMgr
+    ImagePath    REG_EXPAND_SZ    system32\drivers\fltmgr.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FontCache
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\FsDepends
+    ImagePath    REG_EXPAND_SZ    System32\drivers\FsDepends.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ftpsvc
+    ImagePath    REG_EXPAND_SZ    %windir%\system32\svchost.exe -k ftpsvc
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\gagp30kx
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\gagp30kx.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\gpsvc
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HDAudBus
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\HDAudBus.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HidBatt
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\HidBatt.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\hidserv
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HidUsb
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\hidusb.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\hkmsvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HpSAMD
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\HpSAMD.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\HTTP
+    ImagePath    REG_EXPAND_SZ    system32\drivers\HTTP.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\hwpolicy
+    ImagePath    REG_EXPAND_SZ    System32\drivers\hwpolicy.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\i8042prt
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\i8042prt.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iaStorV
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\iaStorV.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iirsp
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\iirsp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IKEEXT
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\intelide
+    ImagePath    REG_EXPAND_SZ    system32\drivers\intelide.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\intelppm
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\intelppm.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ioatdma
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\Drivers\qd260x64.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IPBusEnum
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IpFilterDriver
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\ipfltdrv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iphlpsvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k NetSvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IPMIDRV
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\IPMIDrv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\IPNAT
+    ImagePath    REG_EXPAND_SZ    System32\drivers\ipnat.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\isapnp
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\isapnp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\iScsiPrt
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\msiscsi.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\jenkins
+    ImagePath    REG_EXPAND_SZ    "C:\Program Files\jenkins\jenkins.exe" "-ServiceExec"
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\jmx
+    ImagePath    REG_EXPAND_SZ    "C:\Program Files\jmx\jmx.exe" "-ServiceExec"
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\kbdclass
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\kbdclass.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\kbdhid
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\kbdhid.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KeyIso
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\lsass.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KSecDD
+    ImagePath    REG_EXPAND_SZ    System32\Drivers\ksecdd.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KSecPkg
+    ImagePath    REG_EXPAND_SZ    System32\Drivers\ksecpkg.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ksthunk
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\ksthunk.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\KtmRm
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k NetworkServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LanmanServer
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LanmanWorkstation
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k NetworkService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\lltdio
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\lltdio.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\lltdsvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\lmhosts
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_FC
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\lsi_fc.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_SAS
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\lsi_sas.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_SAS2
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\lsi_sas2.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\LSI_SCSI
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\lsi_scsi.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\luafv
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\luafv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MEDC Server Component - Notification Server
+    ImagePath    REG_EXPAND_SZ    "C:\ManageEngine\DesktopCentral_Server\bin\dcnotificationserver.exe" -k 8027
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MEDCServerComponent-Apache
+    ImagePath    REG_EXPAND_SZ    "C:\ManageEngine\DesktopCentral_Server\apache\bin\dcserverhttpd.exe" -k runservice
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\megasas
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\megasas.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MegaSR
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\MegaSR.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MMCSS
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Modem
+    ImagePath    REG_EXPAND_SZ    system32\drivers\modem.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\monitor
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\monitor.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mouclass
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\mouclass.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mouhid
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\mouhid.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mountmgr
+    ImagePath    REG_EXPAND_SZ    System32\drivers\mountmgr.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mpio
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\mpio.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mpsdrv
+    ImagePath    REG_EXPAND_SZ    System32\drivers\mpsdrv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MpsSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceNoNetwork
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mrxsmb
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\mrxsmb.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mrxsmb10
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\mrxsmb10.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mrxsmb20
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\mrxsmb20.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msahci
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\msahci.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msdsm
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\msdsm.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MSDTC
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\msdtc.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mshidkmdf
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\drivers\mshidkmdf.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msisadrv
+    ImagePath    REG_EXPAND_SZ    system32\drivers\msisadrv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MSiSCSI
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\msiserver
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\msiexec.exe /V
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\mssmbios
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\mssmbios.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\MTConfig
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\MTConfig.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Mup
+    ImagePath    REG_EXPAND_SZ    System32\Drivers\mup.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\napagent
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k NetworkService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NDIS
+    ImagePath    REG_EXPAND_SZ    system32\drivers\ndis.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NdisCap
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\ndiscap.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NdisTapi
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\ndistapi.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Ndisuio
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\ndisuio.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NdisWan
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\ndiswan.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetBIOS
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\netbios.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetBT
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\netbt.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Netlogon
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\lsass.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Netman
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetMsmqActivator
+    ImagePath    REG_EXPAND_SZ    "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\SMSvcHost.exe" -NetMsmqActivator
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetPipeActivator
+    ImagePath    REG_EXPAND_SZ    C:\Windows\Microsoft.NET\Framework64\v4.0.30319\SMSvcHost.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\netprofm
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetTcpActivator
+    ImagePath    REG_EXPAND_SZ    C:\Windows\Microsoft.NET\Framework64\v4.0.30319\SMSvcHost.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NetTcpPortSharing
+    ImagePath    REG_EXPAND_SZ    C:\Windows\Microsoft.NET\Framework64\v4.0.30319\SMSvcHost.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nfrd960
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\nfrd960.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\NlaSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k NetworkService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nsi
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nsiproxy
+    ImagePath    REG_EXPAND_SZ    system32\drivers\nsiproxy.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nvraid
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\nvraid.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nvstor
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\nvstor.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\nv_agp
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\nv_agp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ohci1394
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\ohci1394.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\OpenSSHd
+    ImagePath    REG_EXPAND_SZ    C:\Program Files\OpenSSH\bin\cygrunsrv.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Parport
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\parport.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\partmgr
+    ImagePath    REG_EXPAND_SZ    System32\drivers\partmgr.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pci
+    ImagePath    REG_EXPAND_SZ    system32\drivers\pci.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pciide
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\pciide.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pcmcia
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\pcmcia.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pcw
+    ImagePath    REG_EXPAND_SZ    System32\drivers\pcw.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PEAUTH
+    ImagePath    REG_EXPAND_SZ    system32\drivers\peauth.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PerfHost
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\SysWow64\perfhost.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\pla
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalServiceNoNetwork
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PlugPlay
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k DcomLaunch
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PolicyAgent
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k NetworkServiceNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Power
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k DcomLaunch
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\PptpMiniport
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\raspptp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Processor
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\processr.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ProfSvc
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ProtectedStorage
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\lsass.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Psched
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\pacer.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ql2300
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\ql2300.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ql40xx
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\ql40xx.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasAcd
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\rasacd.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasAgileVpn
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\AgileVpn.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasAuto
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Rasl2tp
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\rasl2tp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasMan
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasPppoe
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\raspppoe.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RasSstp
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\rassstp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\rdbss
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\rdbss.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\rdpbus
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\rdpbus.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPCDD
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\RDPCDD.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPDR
+    ImagePath    REG_EXPAND_SZ    System32\drivers\rdpdr.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPENCDD
+    ImagePath    REG_EXPAND_SZ    system32\drivers\rdpencdd.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RDPREFMP
+    ImagePath    REG_EXPAND_SZ    system32\drivers\rdprefmp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RemoteAccess
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RemoteRegistry
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k regsvc
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RpcEptMapper
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k RPCSS
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RpcLocator
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\locator.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RpcSs
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k rpcss
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\RSoPProv
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\RSoPProv.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\rspndr
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\rspndr.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\s3cap
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\vms3cap.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sacdrv
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\sacdrv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sacsvr
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SamSs
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\lsass.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sbp2port
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\sbp2port.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SCardSvr
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\scfilter
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\scfilter.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Schedule
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SCPolicySvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\seclogon
+    ImagePath    REG_EXPAND_SZ    %windir%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SENS
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Serenum
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\serenum.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Serial
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\serial.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sermouse
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\sermouse.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SessionEnv
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sffdisk
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\sffdisk.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sffp_mmc
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\sffp_mmc.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sffp_sd
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\sffp_sd.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sfloppy
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\sfloppy.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SharedAccess
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ShellHWDetection
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SiSRaid2
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\SiSRaid2.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SiSRaid4
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\sisraid4.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Smb
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\smb.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SNMP
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\snmp.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SNMPTRAP
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\snmptrap.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Spooler
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\spoolsv.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sppsvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\sppsvc.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\sppuinotify
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\srv
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\srv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\srv2
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\srv2.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\srvnet
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\srvnet.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SSDPSRV
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\SstpSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\stexstor
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\stexstor.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\storflt
+    ImagePath    REG_EXPAND_SZ    system32\drivers\vmstorfl.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\storvsc
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\storvsc.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\storvsp
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\storvsp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\swenum
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\swenum.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\swprv
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k swprv
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TapiSrv
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k tapisrv
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TBS
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Tcpip
+    ImagePath    REG_EXPAND_SZ    System32\drivers\tcpip.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TCPIP6
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\tcpip.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tcpipreg
+    ImagePath    REG_EXPAND_SZ    System32\drivers\tcpipreg.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TDPIPE
+    ImagePath    REG_EXPAND_SZ    system32\drivers\tdpipe.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TDTCP
+    ImagePath    REG_EXPAND_SZ    system32\drivers\tdtcp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tdx
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\tdx.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TermDD
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\termdd.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TermService
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k termsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\THREADORDER
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Tomcat8
+    ImagePath    REG_EXPAND_SZ    "C:\Program Files\Apache Software Foundation\tomcat\apache-tomcat-8.0.33\bin\tomcat8.exe" //RS//Tomcat8
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TrkWks
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TrustedInstaller
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\servicing\TrustedInstaller.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tssecsrv
+    ImagePath    REG_EXPAND_SZ    System32\DRIVERS\tssecsrv.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TsUsbFlt
+    ImagePath    REG_EXPAND_SZ    system32\drivers\tsusbflt.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\TsUsbGD
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\TsUsbGD.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\tunnel
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\tunnel.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\uagp35
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\uagp35.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\udfs
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\udfs.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UI0Detect
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\UI0Detect.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\uliagpkx
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\uliagpkx.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\umbus
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\umbus.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UmPass
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\umpass.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UmRdpService
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\upnphost
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalServiceAndNoImpersonation
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbccgp
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\usbccgp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbehci
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\usbehci.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbhub
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\usbhub.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbohci
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\usbohci.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbprint
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\usbprint.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\USBSTOR
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\USBSTOR.SYS
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\usbuhci
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\usbuhci.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\UxSms
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VaultSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\lsass.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxGuest
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\VBoxGuest.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxMouse
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\VBoxMouse.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxService
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\VBoxService.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxSF
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\drivers\VBoxSF.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VBoxVideo
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\VBoxVideo.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vdrvroot
+    ImagePath    REG_EXPAND_SZ    system32\drivers\vdrvroot.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vds
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\vds.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vga
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\vgapnp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VgaSave
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\System32\drivers\vga.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vhdmp
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\vhdmp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\viaide
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\viaide.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Vid
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\Vid.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vmbus
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\vmbus.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VMBusHID
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\VMBusHID.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\volmgr
+    ImagePath    REG_EXPAND_SZ    system32\drivers\volmgr.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\volmgrx
+    ImagePath    REG_EXPAND_SZ    System32\drivers\volmgrx.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\volsnap
+    ImagePath    REG_EXPAND_SZ    system32\drivers\volsnap.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\vsmraid
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\vsmraid.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\VSS
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\vssvc.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\W32Time
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\W3SVC
+    ImagePath    REG_EXPAND_SZ    %windir%\system32\svchost.exe -k iissvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WacomPen
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\wacompen.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wampapache
+    ImagePath    REG_EXPAND_SZ    "c:\wamp\bin\apache\apache2.2.21\bin\httpd.exe" -k runservice
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wampmysqld
+    ImagePath    REG_EXPAND_SZ    c:\wamp\bin\mysql\mysql5.5.20\bin\mysqld.exe wampmysqld
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WANARP
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\wanarp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wanarpv6
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\wanarp.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WAS
+    ImagePath    REG_EXPAND_SZ    %windir%\system32\svchost.exe -k iissvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WcsPlugInService
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k wcssvc
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wd
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\wd.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wdf01000
+    ImagePath    REG_EXPAND_SZ    system32\drivers\Wdf01000.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WdiServiceHost
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WdiSystemHost
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Wecsvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k NetworkService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wercplsupport
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WerSvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k WerSvcGroup
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WfpLwf
+    ImagePath    REG_EXPAND_SZ    system32\DRIVERS\wfplwf.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WIMMount
+    ImagePath    REG_EXPAND_SZ    system32\drivers\wimmount.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WinHttpAutoProxySvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\Winmgmt
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WinRM
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\System32\svchost.exe -k NetworkService
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WLMS
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\wlms\wlms.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WmiAcpi
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\wmiacpi.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wmiApSrv
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\wbem\WmiApSrv.exe
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WPDBusEnum
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\ws2ifsl
+    ImagePath    REG_EXPAND_SZ    \SystemRoot\system32\drivers\ws2ifsl.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wuauserv
+    ImagePath    REG_EXPAND_SZ    %systemroot%\system32\svchost.exe -k netsvcs
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\WudfPf
+    ImagePath    REG_EXPAND_SZ    system32\drivers\WudfPf.sys
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Services\wudfsvc
+    ImagePath    REG_EXPAND_SZ    %SystemRoot%\system32\svchost.exe -k LocalSystemNetworkRestricted
+
+End of search: 346 match(es) found.

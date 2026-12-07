@@ -1,0 +1,27 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Winlogon
+    ReportBootOk    REG_SZ    1
+    Shell    REG_SZ    explorer.exe
+    PreCreateKnownFolders    REG_SZ    {A520A1A4-1780-4FF6-BD18-167343C5AF16}
+    Userinit    REG_SZ    C:\Windows\system32\userinit.exe,
+    VMApplet    REG_SZ    SystemPropertiesPerformance.exe /pagefile
+    AutoRestartShell    REG_DWORD    0x1
+    Background    REG_SZ    0 0 0
+    CachedLogonsCount    REG_SZ    10
+    DebugServerCommand    REG_SZ    no
+    ForceUnlockLogon    REG_DWORD    0x0
+    LegalNoticeCaption    REG_SZ    
+    LegalNoticeText    REG_SZ    
+    PasswordExpiryWarning    REG_DWORD    0x5
+    PowerdownAfterShutdown    REG_SZ    0
+    ShutdownWithoutLogon    REG_SZ    0
+    WinStationsDisabled    REG_SZ    0
+    DisableCAD    REG_DWORD    0x1
+    scremoveoption    REG_SZ    0
+    ShutdownFlags    REG_DWORD    0x5
+    DefaultDomainName    REG_SZ    
+    DefaultUserName    REG_SZ    vagrant
+    AutoAdminLogon    REG_SZ    0
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Winlogon\GPExtensions
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Winlogon\SpecialAccounts

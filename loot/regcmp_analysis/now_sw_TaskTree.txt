@@ -1,0 +1,11 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkdeploy
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bknet
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkregdump
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_net
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_payload
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_boot
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_periodic
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Microsoft
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\rails
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\update_wp_db

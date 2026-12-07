@@ -1,0 +1,71 @@
+== Zadania dodane def -> now ==
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkdeploy
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bknet
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkregdump
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_net
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_payload
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_boot
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_periodic
+
+== Zadania dodane def -> r13 ==
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkregdump
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_payload
+
+== Zadania dodane r13 -> now ==
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkdeploy
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bknet
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_net
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_boot
+ + HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_periodic
+
+== Uslugi: zmiana Start def -> r13 ==
+ BITS: 2 -> 3
+== Uslugi: zmiana Start r13 -> now ==
+Uslugi: total=360 auto(2)=61 disabled(4)=14
+
+== Run (now) ==
+
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Run
+    VBoxTray    REG_SZ    C:\Windows\system32\VBoxTray.exe
+    share    REG_SZ    C:\Windows\setup_linux_share.bat
+
+== RunOnce (now) ==
+
+== Run Wow6432 (now) ==
+
+HKEY_LOCAL_MACHINE\cmp_SW\Wow6432Node\Microsoft\Windows\CurrentVersion\Run
+    SunJavaUpdateSched    REG_SZ    C:\Program Files (x86)\Common Files\Java\Java Update\jusched.exe
+
+
+== Winlogon (now): Shell/Userinit/ShutdownFlags/AutoAdminLogon/DefaultUserName ==
+    Shell    REG_SZ    explorer.exe
+    Userinit    REG_SZ    C:\Windows\system32\userinit.exe,
+    AutoRestartShell    REG_DWORD    0x1
+    ShutdownFlags    REG_DWORD    0x5
+    DefaultUserName    REG_SZ    vagrant
+    AutoAdminLogon    REG_SZ    0
+
+== Session Manager (now): BootExecute/PendingFileRenameOperations ==
+    BootExecute    REG_MULTI_SZ    autocheck autochk *
+
+== TaskTree (now) pelna lista ==
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkdeploy
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bknet
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bkregdump
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_net
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\bootkit_payload
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_boot
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\mbr_guardian_periodic
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Microsoft
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\rails
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\update_wp_db
+
+Zainstalowane programy (DisplayName) count=8
+    DisplayName    REG_SZ    7-Zip 22.01 (x64)
+    DisplayName    REG_SZ    OpenSSH for Windows 7.1p1-1 (remove only)
+    DisplayName    REG_SZ    Oracle VM VirtualBox Guest Additions 6.0.8
+    DisplayName    REG_SZ    Microsoft .NET Framework 4.5.2
+    DisplayName    REG_SZ    Java 8 Update 251 (64-bit)
+    DisplayName    REG_SZ    Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
+    DisplayName    REG_SZ    Java SE Development Kit 8 Update 211 (64-bit)
+    DisplayName    REG_SZ    Microsoft .NET Framework 4.5.2

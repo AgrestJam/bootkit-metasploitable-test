@@ -1,0 +1,254 @@
+================================================================================
+ RAPORT: ANALIZA REJESTRU + ANALIZA PORÓWNAWCZA
+ VM: Metasploitable3-win2k8 (Windows Server 2008 R2 Standard, 6.1.7601, x64)
+ Data raportu: 2026-11-03
+================================================================================
+
+--------------------------------------------------------------------------------
+1. ZESTAW DANYCH (zrzuty hive'ów rejestru, jako SYSTEM)
+--------------------------------------------------------------------------------
+Porównywane trzy migawki:
+
+  A) registry_default                 (baseline, pliki 12:23:30)
+  B) registry_20261103-133608         (zrzut 13:36; log: 04:35:58)
+  C) registry_20261103-143253         (zrzut TERAZ; log: 05:32:44)
+
+Rozmiary (bajty):
+  Hive       default     13:36       teraz
+  SAM          49152     49152       49152
+  SECURITY     28672     28672       28672
+  SOFTWARE  35643392  35643392    35643392
+  SYSTEM     7766016   7766016     7782400   <-- wzrost o 16384 B (teraz)
+
+SHA256 (skróty - pełne w plikach manifestów):
+  default: SAM F959B25E...  SYSTEM 1CFFA5F0...  SECURITY 891799B3...  SOFTWARE E3C27686...
+  13:36:   SAM 6A673B5D...  SYSTEM EF65403B...  SECURITY DD68F55A...  SOFTWARE 641D8590...
+  teraz:   SAM 6425C912...  SYSTEM BA2A0D38...  SECURITY 6B4D0ED9...  SOFTWARE 88C25F44...
+
+UWAGA METODYCZNA:
+  Hash bajtowy hive'ów zmienia się przy każdym zapisie (dane ulotne: znaczniki
+  czasu, LastWrite itd.) - nawet default vs 13:36 mają te same rozmiary, ale
+  inne hashe. Dlatego analizę porównawczą wykonano NA POZIOMIE KLUCZY:
+  załadowano (reg load, jako SYSTEM) hive'y SYSTEM i SOFTWARE z każdej migawki
+  pod tą samą nazwą klucza i wyeksportowano/porównano te same podklucze:
+    - SOFTWARE: Run, RunOnce, Wow6432Node\Run, Winlogon, IFEO,
+                Schedule\TaskCache\Tree, Uninstall(DisplayName)
+    - SYSTEM:   Select, ControlSet001\Control\Session Manager,
+                ControlSet001\Services (Start, ImagePath)
+
+--------------------------------------------------------------------------------
+2. ANALIZA BIEŻĄCEGO REJESTRU (stan teraz)
+--------------------------------------------------------------------------------
+System:
+  - Microsoft Windows Server 2008 R2 Standard, wersja 6.1.7601, 64-bit.
+
+Konta / uprawnienia:
+  - Członkowie grupy Administrators: Administrator, sshd_server, vagrant.
+  - Konta użytkowników m.in.: Administrator, vagrant, anakin_skywalker,
+    artoo_detoo, ben_kenobi, boba_fett, c_three_pio (typowe dla Metasploitable3).
+
+Usługi:
+  - Łącznie 360 usług; automatyczne (Start=2): 61; wyłączone (Start=4): 14.
+  - Brak usług utworzonych przez bootkit (potwierdzone - brak różnic Start/ImagePath
+    między migawkami poza jedną zmianą środowiskową, patrz sekcja 3).
+
+Klasyczne autostarty (bez zmian względem baseline):
+  - HKLM\...\Run:  VBoxTray = C:\Windows\system32\VBoxTray.exe
+                   share    = C:\Windows\setup_linux_share.bat
+  - Wow6432Node\Run: SunJavaUpdateSched = ...\Java Update\jusched.exe
+  - RunOnce: (puste)
+  - Winlogon: Shell=explorer.exe, Userinit=C:\Windows\system32\userinit.exe,
+              AutoAdminLogon=0, DefaultUserName=vagrant, ShutdownFlags=0x5
+  - Session Manager BootExecute = "autocheck autochk *" (czyste, bez nietypowych wpisów)
+  - Image File Execution Options: brak podejrzanych wpisów.
+
+Zadania harmonogramu (TaskCache\Tree) - stan teraz:
+  Zadania systemowe/aplikacyjne: Microsoft, rails, update_wp_db
+  Zadania DODANE przez nas (persistence / narzędzia):
+    bootkit_payload, bootkit_net, mbr_guardian_boot, mbr_guardian_periodic
+    oraz pozostałe jednorazowe: bkdeploy, bknet, bkregdump
+
+Zainstalowane programy (Uninstall\DisplayName, 8 wpisów):
+  7-Zip 22.01 (x64), OpenSSH for Windows 7.1p1-1, VirtualBox Guest Additions 6.0.8,
+  .NET Framework 4.5.2, Java 8 Update 251 (x64), VC++ 2008 x64, JDK 8 Update 211.
+
+Artefakty bootkita (poza rejestrem - dla kontekstu):
+  - MBR: LBA0 = bootkit (magic "POLVF1"), LBA1 = oryginalny MBR, LBA2 = licznik "BKT".
+  - Pliki: C:\hives\*, C:\polish_virus_do_not_install.ps1/.bat,
+    C:\ProgramData\polish_virus_install.log, C:\ProgramData\mbrguard.log,
+    C:\Windows\System32\drivers\etc\{bootkit.bin,mbr_orig.bin,mbr_guardian.ps1}.
+  - Sieć: 10.0.2.2:4444 (drzewo C:\), :8082 (log instalacji), :8083 (obrazy).
+
+--------------------------------------------------------------------------------
+3. ANALIZA PORÓWNAWCZA (default -> 13:36 -> teraz)
+--------------------------------------------------------------------------------
+Liczba różnic w kluczach (linie):
+  Klucz                 def->13:36  13:36->teraz  def->teraz
+  SOFTWARE\Run                0            0            0
+  SOFTWARE\RunOnce            0            0            0
+  Wow6432Node\Run             0            0            0
+  Winlogon                    2            0            2
+  IFEO                        0            0            0
+  TaskCache\Tree              3            5            8
+  SYSTEM\Select               0            0            0
+  Session Manager             0            0            0
+  Services\Start              2            0            2
+  Services\ImagePath          0            0            0
+  Uninstall(DisplayName)      0            0            0
+
+3.1 Zadania harmonogramu (TaskCache\Tree) - GŁÓWNA ZMIANA
+  Dodane def -> 13:36:
+    + bkregdump          (narzędzie: zrzut rejestru)
+    + bootkit_payload    (payload: plik na pulpicie)
+  Dodane 13:36 -> teraz:
+    + bkdeploy           (narzędzie: wdrożenie bootkita)
+    + bknet              (narzędzie: test payloadu sieciowego)
+    + bootkit_net        (payload sieciowy: drzewo + obrazy)
+    + mbr_guardian_boot      (self-healing MBR, onstart)
+    + mbr_guardian_periodic  (self-healing MBR, co 5 min)
+  Łącznie dodane def -> teraz: 7 zadań (powyższe).
+  Wniosek: trwałość (persistence) realizowana jest przez ZADANIA HARMONOGRAMU,
+  a nie przez klasyczne klucze Run/RunOnce ani usługi - dlatego jest niewidoczna
+  w typowych autostartach Run/Services.
+
+3.2 Usługi
+  Zmiana Start def -> 13:36: BITS: 2 (auto) -> 3 (manual). 13:36 -> teraz: BRAK.
+  Brak nowych usług i brak zmienionych ImagePath. Zmiana BITS to typowa zmiana
+  środowiskowa/administracyjna, niepowiązana z bootktem.
+
+3.3 Winlogon
+  Zmiana def -> 13:36: ShutdownFlags: 0x9 -> 0x5. 13:36 -> teraz: BRAK.
+  Shell/Userinit/AutoAdminLogon bez zmian (brak podmiany powłoki).
+  Zmiana ShutdownFlags nie jest artefaktem bootkita (dotyczy opcji zamykania).
+
+3.4 Pozostałe
+  Run / RunOnce / Wow6432Node\Run / IFEO / Uninstall / Session Manager (BootExecute)
+  / SYSTEM\Select - BEZ ZMIAN między wszystkimi migawkami.
+  BootExecute pozostaje "autocheck autochk *" - nasz payload NIE używa mechanizmu
+  BootExecute, co potwierdza porównanie.
+
+3.5 Hive'y (poziom pliku)
+  Wszystkie hive'y mają różne hashe między migawkami (dane ulotne). SYSTEM wzrósł
+  o 16384 B w migawce "teraz"; pozostałe bez zmiany rozmiaru. Wzrost SYSTEM nie
+  ujawnił się jako nowe usługi/zmiany Start/ImagePath - to szum/przyrost danych
+  ulotnych (m.in. wpisy powiązane z harmonogramem/konfiguracją), nie nowa usługa.
+
+--------------------------------------------------------------------------------
+4. WNIOSKI
+--------------------------------------------------------------------------------
+1) Persistence bootkita NIE opiera się na Run/RunOnce ani na usługach - jedynym
+   śladem w rejestrze są ZADANIA HARMONOGRAMU (TaskCache\Tree). To utrudnia
+   wykrycie klasycznymi narzędziami autoruns (Run/Services).
+2) Bootkit nie modyfikuje Winlogon (Shell/Userinit) ani BootExecute - brak
+   "tradycyjnych" hooków logowania.
+3) Porównanie pokazuje czytelną oś czasu:
+     - 13:36: pierwsze zadania (bootkit_payload, bkregdump),
+     - teraz: pełny zestaw (bootkit_net, oba strażniki MBR, narzędzia).
+4) Zmiany niepowiązane z bootktem (BITS Start 2->3, Winlogon ShutdownFlags
+   0x9->0x5) wystąpiły wyłącznie default->13:36 i mają charakter środowiskowy.
+5) Ze względu na ulotność hive'ów wiarygodna jest tylko analiza na poziomie
+   kluczy (nie hash bajtowy).
+
+--------------------------------------------------------------------------------
+5. WSKAŹNIKI KOMPROMITACJI (IOC) - rejestr i otoczenie
+--------------------------------------------------------------------------------
+Rejestr (zadania): bootkit_payload, bootkit_net, mbr_guardian_boot,
+                   mbr_guardian_periodic (+ pozostałe narzędzia: bkdeploy, bknet,
+                   bkregdump - jednorazowe, wciąż zarejestrowane).
+Pliki:             C:\hives\*, C:\polish_virus_do_not_install.ps1/.bat,
+                   C:\ProgramData\polish_virus_install.log,
+                   C:\ProgramData\mbrguard.log,
+                   C:\Windows\System32\drivers\etc\{bootkit.bin,mbr_orig.bin,mbr_guardian.ps1}
+Dysk:              LBA0 bootkit (magic POLVF1), LBA1 oryginalny MBR, LBA2 licznik BKT
+Sieć:              10.0.2.2:4444 (tree), :8082 (install log), :8083 (obrazy)
+
+--------------------------------------------------------------------------------
+6. PLIKI / ZAŁĄCZNIKI
+--------------------------------------------------------------------------------
+Zrzuty:      E:\METASPLOTIABLE\loot\registry_default\
+             E:\METASPLOTIABLE\loot\registry_20261103-133608\
+             E:\METASPLOTIABLE\loot\registry_20261103-143253\
+Eksporty:    E:\METASPLOTIABLE\loot\regcmp_analysis\  (def_*, r13_*, now_*.txt,
+             analysis_summary.txt)
+Skrypt:      C:\Users\adasl\AppData\Local\Temp\opencode\bootkit\reg_compare.ps1
+             C:\Users\adasl\AppData\Local\Temp\opencode\bootkit\analyze_reg.ps1
+
+================================================================================
+22. KOLEJNA ANALIZA + PORÓWNANIE Z "PRZED ZMIANAMI" I Z DEFAULT
+================================================================================
+Nowy zrzut (opisany ponizej):
+  registry_20261103-152610  (dump 15:26:02, jako SYSTEM)
+
+Porownywane migawki:
+  D) registry_default              (baseline, 12:23)          -> "default"
+  P) registry_20261103-143253      (14:32)                    -> "przed zmianami"
+  N) registry_20261103-152610      (15:26, po wdrozeniu stealth) -> "now"
+
+Rozmiary / hashe (bajty):
+  Hive      default            przed zmianami     now
+  SYSTEM    7766016 (1CFFA5F0) 7782400 (BA2A0D38) 7798784 (71D1CF27)
+  SOFTWARE  35643392 (E3C27686) 35643392 (88C25F44) 35643392 (F6A7DEAF)
+  (SAM/SECURITY bez zmian rozmiaru; hashe wszystkie rozne - dane ulotne,
+   dlatego porownanie na poziomie kluczy)
+
+Liczba roznic w kluczach:
+  Klucz                 def-vs-now  prev-vs-now
+  SOFTWARE\Run                0          0
+  SOFTWARE\RunOnce            0          0
+  Wow6432Node\Run             0          0
+  Winlogon                    2          2
+  IFEO                        0          0
+  TaskCache\Tree              2          6
+  SYSTEM\Select               0          0
+  Session Manager             0          0
+  Services\Start              2          0
+  Services\ImagePath          0          0
+  Uninstall(DisplayName)      0          0
+
+22.1 ZADANIA (TaskCache\Tree) - najwazniejsze
+  Rozmiar eksportu: default 391 B -> przed zmianami 997 B -> now 392 B.
+  - prev -> now: USUNIETO 6 zadan (dokladnie nasza persistence):
+        bkdeploy, bknet, bootkit_net, bootkit_payload,
+        mbr_guardian_boot, mbr_guardian_periodic
+    => potwierdzenie, ze tryb -Stealth wyczyscil wpisy zadan z rejestru.
+  - def -> now: tylko 2 roznice:
+        + bkregdump  (zadanie NARZEDZIA zrzutu rejestru, nie bootkita;
+                      utworzone przy tym zrzucie, nastepnie usuniete)
+        - hivedump   (zadanie z pierwszej sesji, obecne w default, pozniej usuniete)
+    => w TaskCache NIE ma juz zadnej persistence bootkita.
+
+22.2 Winlogon
+  ShutdownFlags: default 0x9 -> przed zmianami 0x5 -> now 0x27.
+  Zmiana zachodzi w czasie (zamykanie/restart), charakter srodowiskowy/OS,
+  NIE jest to artefakt bootkita (Shell=explorer.exe, Userinit bez zmian).
+
+22.3 Uslugi
+  def -> now: BITS Start 2 (auto) -> 3 (manual). prev -> now: BRAK zmian.
+  Brak nowych uslug; brak zmian ImagePath.
+
+22.4 Pozostale
+  Run/RunOnce/Wow6432\Run/IFEO/Uninstall/BootExecute(Session Manager)/Select/
+  ImagePath - BEZ ZMIAN miedzy wszystkimi migawkami.
+
+--------------------------------------------------------------------------------
+WNIOSKI (analiza po zmianach)
+--------------------------------------------------------------------------------
+1) Po wdrozeniu stealth rejestr nie zawiera juz zadnej persistence bootkita:
+   usunieto 6 zadan; jedyne delty TaskCache vs default to zadanie narzedzia
+   zrzutu (bkregdump, pozniej usuniete) oraz historyczne hivedump.
+2) Klasyczne autostarty (Run/RunOnce/BootExecute) i uslugi pozostaja bez zmian;
+   BITS (2->3) i Winlogon ShutdownFlags to zmiany srodowiskowe, nie bootkit.
+3) Trwalosc jest teraz POZA rejestrem: bootkit w MBR (dziala przy starcie) +
+   launcher w folderze Startup (plik .vbs, uruchamiany przy logowaniu).
+4) Rejestr jest "czysty" wzgledem baseline (poza ww. szumem), co realizuje
+   maskowanie obecnosci w rejestrze przy zachowaniu dzialania bootkita.
+
+Pliki:
+  Zrzuty:  loot\registry_default\, loot\registry_20261103-143253\,
+           loot\registry_20261103-152610\
+  Eksporty: loot\regcmp2_analysis\ (def_*, prev_*, now_*.txt, _compare.log)
+  Skrypt:  ...\bootkit\reg_compare2.ps1
+
+================================================================================
+ KONIEC RAPORTU
+================================================================================

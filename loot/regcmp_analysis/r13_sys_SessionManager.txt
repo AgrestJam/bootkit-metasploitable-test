@@ -1,0 +1,31 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager
+    CriticalSectionTimeout    REG_DWORD    0x278d00
+    GlobalFlag    REG_DWORD    0x0
+    HeapDeCommitFreeBlockThreshold    REG_DWORD    0x0
+    HeapDeCommitTotalFreeThreshold    REG_DWORD    0x0
+    HeapSegmentCommit    REG_DWORD    0x0
+    HeapSegmentReserve    REG_DWORD    0x0
+    ProcessorControl    REG_DWORD    0x2
+    ResourceTimeoutCount    REG_DWORD    0x9e340
+    BootExecute    REG_MULTI_SZ    autocheck autochk *
+    ExcludeFromKnownDlls    REG_MULTI_SZ    
+    ObjectDirectories    REG_MULTI_SZ    \Windows\0\RPC Control
+    ProtectionMode    REG_DWORD    0x1
+    NumberOfInitialSessions    REG_DWORD    0x2
+    SetupExecute    REG_MULTI_SZ    
+
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\AppCompatCache
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\Configuration Manager
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\DOS Devices
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\Environment
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\Executive
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\FileRenameOperations
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\I/O System
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\kernel
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\KnownDLLs
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\Memory Management
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\Power
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\Quota System
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\SubSystems
+HKEY_LOCAL_MACHINE\cmp_SYS\ControlSet001\Control\Session Manager\WPA

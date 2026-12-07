@@ -1,0 +1,5 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SW\Microsoft\Windows\CurrentVersion\Run
+    VBoxTray    REG_SZ    C:\Windows\system32\VBoxTray.exe
+    share    REG_SZ    C:\Windows\setup_linux_share.bat
+

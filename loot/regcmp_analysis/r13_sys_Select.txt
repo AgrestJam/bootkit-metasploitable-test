@@ -1,0 +1,7 @@
+﻿
+HKEY_LOCAL_MACHINE\cmp_SYS\Select
+    Current    REG_DWORD    0x1
+    Default    REG_DWORD    0x1
+    Failed    REG_DWORD    0x0
+    LastKnownGood    REG_DWORD    0x2
+
